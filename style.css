@@ -1365,3 +1365,23 @@ h6 {
 .footer-legal a:hover {
     color: var(--color-amber-400);
 }
+/* Lucknow branch gallery */
+.lucknow-grid .gallery-image {
+    height: 260px;
+}
+
+.lucknow-grid .gallery-image img {
+    object-fit: cover;
+}
+
+@media (min-width: 1024px) {
+    .lucknow-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.about-owner {
+    margin-bottom: 1.5rem;
+    font-size: 1.125rem;
+    color: var(--color-gray-800);
+}
